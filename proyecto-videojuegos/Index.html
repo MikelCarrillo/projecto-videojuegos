@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script id="redirLocalAngel">if(location.protocol === "file:") location.replace("PortalLocal.html#Index.html" + location.search);</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de noticias</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap" rel="stylesheet">
+    <link href="./DOMJS/vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./DOMJS/estilos.css">
+    <link rel="stylesheet" href="./DOM_CENTRAL/AccesibilidadAngel.css">
+</head>
+<body>
+    <header class="encabezado sticky-top">
+        <nav class="navbar navbar-expand-md navbar-c4" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container-xxl">
+                <ul class="navbar-nav navbar-c4__lista" id="listaNavegacionPrincipal">
+                    <li class="nav-item navbar-c4__marca">
+                        <button class="navbar-c4__menu" type="button" id="botonBarraLateral" aria-controls="barraLateral" aria-expanded="false" aria-label="Abrir menú lateral"><i class="bi bi-list" aria-hidden="true"></i></button>
+                        <a class="navbar-brand navbar-c4__enlace-marca" href="Index.html"><h1 class="navbar-c4__titulo">Portal Gamer</h1></a>
+                        <img id="logo" class="navbar-c4__logo" src="./DOMJS/img/logo.svg" alt="Logo del portal">
+                    </li>
+                    <li class="nav-item navbar-c4__item navbar-c4__item--inicio"><a class="nav-link navbar-c4__boton" href="Index.html">Inicio</a></li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--info" data-pagina="informacion">
+                    <label class="navbar-c4__etiqueta" for="selectinfoangel">Información</label>
+                    <select id="selectinfoangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--teorias" data-pagina="teorias">
+                    <label class="navbar-c4__etiqueta" for="selectteoriaangel">Teorías</label>
+                    <select id="selectteoriaangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--comprar" data-pagina="comprar">
+                    <label class="navbar-c4__etiqueta" for="selectcomprarangel">Comprar</label>
+                    <select id="selectcomprarangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                    <li class="nav-item navbar-c4__item navbar-c4__item--ajustes"><a class="nav-link navbar-c4__boton" href="Ajustes.html">Ajustes</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Barra lateral izquierda (se llena desde JS/barra-navegacion.js) -->
+        <aside class="offcanvas offcanvas-start sidebar-c4" data-bs-theme="dark" tabindex="-1" id="barraLateral" aria-labelledby="tituloBarraLateral">
+            <div class="offcanvas-header sidebar-c4__cabecera">
+                <h2 class="offcanvas-title sidebar-c4__titulo" id="tituloBarraLateral">Menú</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="sidebar-c4__lista" id="listaBarraLateral"></ul>
+            </div>
+        </aside>
+    </header>
+    <p id="estadoSesionAngel" class="estadoSesionAngel" role="status">Sesión: invitado</p>
+    <hr>
+    <main>
+        <h2>Explora el universo de los videojuegos</h2>
+        <p>Descubre diez títulos que destacan por sus mundos, historias y mecánicas. Desde aventuras de fantasía hasta experiencias de supervivencia y relatos interactivos, este portal reúne información para elegir tu próxima partida, conocer sus secretos y compartir tus propias interpretaciones.</p>
+        <section>
+            <h3>Guía de exploración</h3>
+            <p>En Información encontrarás sinopsis, plataformas, modos, mecánicas, dificultades y desbloqueables. En Comprar puedes consultar las tiendas oficiales compatibles con cada juego. En Teorías podrás descubrir las ideas de la comunidad y enviar las tuyas para revisión.</p>
+        </section>
+        <section>
+            <h3>Noticias y novedades de los diez videojuegos</h3>
+            <p>Selección editorial de actualizaciones, lanzamientos y acontecimientos relevantes. Cada noticia incluye su fecha y fuente; no es un feed automático.</p>
+            <div id="catalogoInicioAngel"></div>
+        </section>
+    </main>
+    <section>
+        <h2>Teorías destacadas de la comunidad</h2>
+        <div id="vistasPreviasAngel"></div>
+    </section>
+    <hr>
+    <footer>
+       <p>Portal Gamer · Proyecto académico de videojuegos.</p>
+    </footer>
+      <script src="./DOMJS/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./DOMJS/barra-navegacion.js"></script>
+    <script type="module" src="./DOM_CENTRAL/DOM.js"></script>
+</body>
+</html>

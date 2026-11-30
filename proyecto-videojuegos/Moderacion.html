@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script id="redirLocalAngel">if(location.protocol === "file:") location.replace("PortalLocal.html#Moderacion.html" + location.search);</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moderación | Portal Gamer</title>
+    <link rel="stylesheet" href="./DOMJS/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="./DOMJS/estilos.css">
+    <link rel="stylesheet" href="./DOM_CENTRAL/AccesibilidadAngel.css">
+</head>
+<body>
+    <main class="moderacionDirectaAngel">
+        <p>Portal Gamer · Panel del equipo</p>
+        <h1>Moderación de teorías</h1>
+        <p>Revisa las teorías enviadas por los usuarios y decide cuáles publicar.</p>
+        <p id="avisoModeracionAngel" role="status"></p>
+        <p id="mensajeModeracionAngel" role="status" aria-live="polite"></p>
+        <section id="panelModeracionAngel">
+            <h2>Teorías pendientes</h2>
+            <div id="pendientesAngel"></div>
+            <h2>Historial de decisiones</h2>
+            <div id="historialAngel"></div>
+        </section>
+        <p><a href="Index.html">Volver a Portal Gamer</a></p>
+    </main>
+    <script type="module" src="./DOM_CENTRAL/DOM.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script id="redirLocalAngel">if(location.protocol === "file:") location.replace("PortalLocal.html#Ajustes.html" + location.search);</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajustes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap" rel="stylesheet">
+    <link href="./DOMJS/vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./DOMJS/estilos.css">
+    <link rel="stylesheet" href="./DOM_CENTRAL/AccesibilidadAngel.css">
+</head>
+<body>
+    <header class="encabezado sticky-top">
+        <nav class="navbar navbar-expand-md navbar-c4" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container-xxl">
+                <ul class="navbar-nav navbar-c4__lista" id="listaNavegacionPrincipal">
+                    <li class="nav-item navbar-c4__marca">
+                        <button class="navbar-c4__menu" type="button" id="botonBarraLateral" aria-controls="barraLateral" aria-expanded="false" aria-label="Abrir menú lateral"><i class="bi bi-list" aria-hidden="true"></i></button>
+                        <a class="navbar-brand navbar-c4__enlace-marca" href="Index.html"><h1 class="navbar-c4__titulo">Portal Gamer</h1></a>
+                        <img id="logo" class="navbar-c4__logo" src="./DOMJS/img/logo.svg" alt="Logo del portal">
+                    </li>
+                    <li class="nav-item navbar-c4__item navbar-c4__item--inicio"><a class="nav-link navbar-c4__boton" href="Index.html">Inicio</a></li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--info" data-pagina="informacion">
+                    <label class="navbar-c4__etiqueta" for="selectinfoangel">Información</label>
+                    <select id="selectinfoangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--teorias" data-pagina="teorias">
+                    <label class="navbar-c4__etiqueta" for="selectteoriaangel">Teorías</label>
+                    <select id="selectteoriaangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                <li class="nav-item navbar-c4__item navbar-c4__item--comprar" data-pagina="comprar">
+                    <label class="navbar-c4__etiqueta" for="selectcomprarangel">Comprar</label>
+                    <select id="selectcomprarangel" class="form-select form-select-sm navbar-c4__select">
+                    <option value="" disabled selected>-- Selecciona un juego--</option>
+                    <option value="elden-ring">Elden Ring</option>
+                    <option value="resident-evil-4-2023">Resident evil 4 Remake</option>
+                    <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+                    <option value="zelda-totk">The Legend of Zelda: Tears of the Kingdom</option>
+                    <option value="god-of-war-ragnarok">God of War Ragnarök</option>
+                    <option value="hollow-knight">Hollow Knight</option>
+                    <option value="cyberpunk-2077">Cyberpunk 2077</option>
+                    <option value="undertale">Undertale</option>
+                    <option value="baldurs-gate-3">Baldur's Gate 3</option>
+                    <option value="minecraft">Minecraft</option>
+                    </select>
+                </li>
+                    <li class="nav-item navbar-c4__item navbar-c4__item--ajustes"><a class="nav-link navbar-c4__boton" href="Ajustes.html">Ajustes</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Barra lateral izquierda (se llena desde JS/barra-navegacion.js) -->
+        <aside class="offcanvas offcanvas-start sidebar-c4" data-bs-theme="dark" tabindex="-1" id="barraLateral" aria-labelledby="tituloBarraLateral">
+            <div class="offcanvas-header sidebar-c4__cabecera">
+                <h2 class="offcanvas-title sidebar-c4__titulo" id="tituloBarraLateral">Menú</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="sidebar-c4__lista" id="listaBarraLateral"></ul>
+            </div>
+        </aside>
+    </header>
+    <p id="estadoSesionAngel" class="estadoSesionAngel" role="status">Sesión: invitado</p>
+    <hr>
+    <main>
+        <h2>Ajustes</h2>
+        <section>
+            <h3>Preferencias de visualización</h3>
+            <button type="button" id="modoOscuroAngel" aria-pressed="false">Activar modo oscuro</button>
+            <button type="button" id="modoDaltonismoAngel" aria-pressed="false">Activar versión para daltonismo</button>
+            <p>La versión para daltonismo usa colores de alto contraste y estados escritos.</p>
+        </section>
+        <p id="mensajeCuentaAngel" role="status" aria-live="polite" tabindex="-1" hidden></p>
+        <section id="cuentaInvitadoAngel" class="cuenta">
+                <article class="cuenta__tarjeta" aria-labelledby="tituloLogin">
+                <div class="cuenta__panel">
+                    <div id="carouselLogin" class="carousel slide carousel-fade cuenta__carrusel" data-bs-ride="carousel" aria-label="Portadas de videojuegos">
+                        <div class="carousel-indicators cuenta__indicadores">
+                            <button type="button" data-bs-target="#carouselLogin" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Portada 1"></button>
+                            <button type="button" data-bs-target="#carouselLogin" data-bs-slide-to="1" aria-label="Portada 2"></button>
+                            <button type="button" data-bs-target="#carouselLogin" data-bs-slide-to="2" aria-label="Portada 3"></button>
+                            <button type="button" data-bs-target="#carouselLogin" data-bs-slide-to="3" aria-label="Portada 4"></button>
+                        </div>
+                        <div class="carousel-inner">
+                        <div class="carousel-item cuenta__diapositiva active" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/zelda-ocarina-of-time.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de The Legend of Zelda: Ocarina of Time">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/minecraft.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Minecraft">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/resident-evil-4.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Resident Evil 4 Remake">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/red-dead-redemption-2.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Red Dead Redemption 2">
+                        </div>
+                        </div>
+                    </div>
+                    <div class="cuenta__panel-contenido">
+                        <div class="cuenta__panel-cabecera">
+                            <span class="cuenta__etiqueta">Tu comunidad gamer</span>
+                            <i class="bi bi-controller cuenta__icono" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="cuenta__titular">¡Vuelve a la partida!</p>
+                            <p class="cuenta__bajada">Tus juegos, noticias y teorías favoritas te están esperando.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cuenta__formulario">
+                    <h3 id="tituloLogin">Iniciar sesión</h3>
+                    <p>¡Qué bueno verte de nuevo! Accede a tu cuenta.</p>
+                    <form id="formLoginAngel">
+                            <p><label for="correoLoginAngel">Correo</label>
+                            <input type="email" id="correoLoginAngel" required autocomplete="username"></p>
+                            <p><label for="claveLoginAngel">Contraseña</label>
+                            <input type="password" id="claveLoginAngel" required autocomplete="current-password"></p>
+                            <button type="submit">Iniciar sesión</button>
+                        </form>
+                    <p id="mensajeLoginAngel" role="status" hidden></p>
+                    <p class="cuenta__cambio">¿Aún no tienes una cuenta? <a class="cuenta__enlace-boton" href="#tituloRegistro">Crear cuenta</a></p>
+                </div>
+            </article>
+                <article class="cuenta__tarjeta" aria-labelledby="tituloRegistro">
+                <div class="cuenta__panel">
+                    <div id="carouselRegistro" class="carousel slide carousel-fade cuenta__carrusel" data-bs-ride="carousel" aria-label="Portadas de videojuegos">
+                        <div class="carousel-indicators cuenta__indicadores">
+                            <button type="button" data-bs-target="#carouselRegistro" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Portada 1"></button>
+                            <button type="button" data-bs-target="#carouselRegistro" data-bs-slide-to="1" aria-label="Portada 2"></button>
+                            <button type="button" data-bs-target="#carouselRegistro" data-bs-slide-to="2" aria-label="Portada 3"></button>
+                            <button type="button" data-bs-target="#carouselRegistro" data-bs-slide-to="3" aria-label="Portada 4"></button>
+                        </div>
+                        <div class="carousel-inner">
+                        <div class="carousel-item cuenta__diapositiva active" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/god-of-war-ragnarok.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de God of War Ragnarök">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/hollow-knight.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Hollow Knight">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/elden-ring.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Elden Ring">
+                        </div>
+                        <div class="carousel-item cuenta__diapositiva" data-bs-interval="4000">
+                            <img src="./DOMJS/img/carrusel/cyberpunk-2077.jpg" class="d-block w-100 cuenta__imagen" alt="Portada de Cyberpunk 2077">
+                        </div>
+                        </div>
+                    </div>
+                    <div class="cuenta__panel-contenido">
+                        <div class="cuenta__panel-cabecera">
+                            <span class="cuenta__etiqueta">Tu comunidad gamer</span>
+                            <i class="bi bi-controller cuenta__icono" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p class="cuenta__titular">¡Únete a la partida!</p>
+                            <p class="cuenta__bajada">Crea tu cuenta y descubre más sobre tus videojuegos favoritos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cuenta__formulario">
+                    <h3 id="tituloRegistro">Crear cuenta</h3>
+                    <p>Demostración local: usa un correo y una contraseña ficticios.</p>
+                    <form id="formRegistroAngel">
+                            <p><label for="nombreRegistroAngel">Nombre</label>
+                            <input id="nombreRegistroAngel" required maxlength="60"></p>
+                            <p><label for="usuarioRegistroAngel">Nombre de usuario</label>
+                            <input id="usuarioRegistroAngel" required minlength="3" maxlength="30"></p>
+                            <p><label for="correoRegistroAngel">Correo</label>
+                            <input type="email" id="correoRegistroAngel" required maxlength="100"></p>
+                            <p><label for="claveRegistroAngel">Contraseña (mínimo 6 caracteres)</label>
+                            <input type="password" id="claveRegistroAngel" required minlength="6" maxlength="80" autocomplete="new-password"></p>
+                            <button type="submit">Registrarse</button>
+                        </form>
+                    <p id="mensajeRegistroAngel" role="status" hidden></p>
+                    <p class="cuenta__cambio">¿Ya tienes una cuenta? <a class="cuenta__enlace-boton" href="#tituloLogin">Iniciar sesión</a></p>
+                </div>
+            </article>
+        </section>
+        <section id="perfilAngel" hidden>
+            <h3>Mi perfil</h3>
+            <p><a href="Teorias.html#formTeoriaAngel">Enviar una teoría</a></p>
+            <img id="fotoPerfilAngel" alt="Foto de perfil" width="100" height="100" hidden>
+            <p>Nombre: <span id="nombrePerfilAngel"></span></p>
+            <p>Usuario: <span id="usuarioPerfilAngel"></span></p>
+            <p>Correo: <span id="correoPerfilAngel"></span></p>
+            <p>Tipo de cuenta: <span id="rolPerfilAngel"></span></p>
+            <button type="button" id="editarUsuarioAngel" aria-expanded="false" aria-controls="formUsuarioAngel">Cambiar nombre de usuario</button>
+            <form id="formUsuarioAngel" hidden>
+                <label for="nuevoUsuarioAngel">Nuevo nombre de usuario</label>
+                <input id="nuevoUsuarioAngel" required minlength="3" maxlength="30">
+                <button type="submit">Guardar nombre</button>
+            </form>
+            <p><button type="button" id="editarFotoAngel">Modificar foto de perfil</button>
+            <input type="file" id="archivoFotoAngel" accept="image/png,image/jpeg,image/webp" hidden>
+            <button type="button" id="quitarFotoAngel">Quitar foto</button></p>
+            <p>Formatos PNG, JPG o WebP, máximo 500 KB.</p>
+            <button type="button" id="cerrarSesionAngel">Cerrar sesión</button>
+            <h3>Mis teorías enviadas</h3>
+            <div id="misTeoriasAngel"></div>
+            <h3>Mis teorías aceptadas</h3>
+            <div id="misAceptadasAngel"></div>
+        </section>
+
+    </main>
+    <hr>
+    <footer><p>Portal Gamer · Proyecto académico de videojuegos.</p></footer>
+    <script src="./DOMJS/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./DOMJS/barra-navegacion.js"></script>
+    <script src="./DOMJS/carruseles.js"></script>
+    <script type="module" src="./DOM_CENTRAL/DOM.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Accesibilidad: no se pintan indiscriminadamente divs, overlays ni controles Bootstrap. */
+[hidden]{display:none!important}
+.fotoAutorAngel,#fotoPerfilAngel{object-fit:cover}
+.textoTeoriaAngel{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+html.modoOscuroAngel{color-scheme:dark;--fondoAngel:#111827;--panelAngel:#1b2537;--textoAngel:#f5f7ff;--enlaceAngel:#a9d8ff;--bordeAngel:#8292ab}
+html.modoDaltonismoAngel{--fondoAngel:#f7f8fc;--panelAngel:#fff;--textoAngel:#17233b;--enlaceAngel:#004a91;--bordeAngel:#526581;--c-lima:#f0b429;--c-lima-borde:#0066a6;--c-azul:#004a91}
+html.modoOscuroAngel.modoDaltonismoAngel{--fondoAngel:#111827;--panelAngel:#1b2537;--textoAngel:#fff;--enlaceAngel:#a9d8ff;--bordeAngel:#9bb3cc}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel){--c-pagina:var(--fondoAngel);--c-superficie:var(--panelAngel);--c-texto:var(--textoAngel);--c-enlace:var(--enlaceAngel);--bs-body-bg:var(--fondoAngel);--bs-body-color:var(--textoAngel);--bs-border-color:var(--bordeAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) body{background:var(--fondoAngel);color:var(--textoAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) :is(main,footer,body>section:not(.carrusel-c4)){color:var(--textoAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) :is(main>div,main>section,.bloqueInfoAngel,.tarjetaTeoriaAngel,.noticiaAngel,.cuenta__tarjeta){background:var(--panelAngel);color:var(--textoAngel);border-color:var(--bordeAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) :is(main,body>section:not(.carrusel-c4)) a:not(.btn){color:var(--enlaceAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) :is(main,body>section:not(.carrusel-c4)) :is(input,textarea,select){color:var(--textoAngel);background-color:var(--panelAngel);border-color:var(--bordeAngel)}
+html.modoDaltonismoAngel :is(button,a,input,select,textarea):focus-visible{outline:3px solid #e69f00;outline-offset:3px}
+html.modoDaltonismoAngel .estadoTeoriaAngel{font-weight:bold;border-left:4px solid var(--enlaceAngel);padding-left:8px;text-decoration:underline}
+/* Los controles solo interceptan clics dentro de su círculo, no en toda la columna. */
+.carrusel-c4 .carousel{position:relative}
+.carrusel-c4 .carousel-inner{padding-inline:clamp(42px,5vw,74px)}
+.carrusel-c4 .carrusel-c4__control{position:absolute;top:50%;bottom:auto;transform:translateY(-50%);width:36px;height:36px;opacity:1;border:0;border-radius:50%;background:#17233b;color:white;z-index:3;box-shadow:none}
+.carrusel-c4 .carousel-control-prev{left:6px;right:auto}
+.carrusel-c4 .carousel-control-next{right:6px;left:auto}
+.carrusel-c4 .carrusel-c4__control :is(.carousel-control-prev-icon,.carousel-control-next-icon){filter:none;width:20px;height:20px}
+.carrusel-c4 .carrusel-c4__control:hover{background:#344e76}
+.carrusel-c4 .carousel-indicators{pointer-events:none}
+.carrusel-c4 .carousel-indicators button{pointer-events:auto;border:0;border-radius:3px;height:5px;background-color:#17233b;box-shadow:none}
+.cuenta__indicadores button{pointer-events:auto}
+html.modoOscuroAngel .carrusel-c4{background:#25354e;color:#fff}
+html.modoOscuroAngel .carrusel-c4 .carousel-indicators button{background:#fff}
+html.modoDaltonismoAngel:not(.modoOscuroAngel) .carrusel-c4{background:#f0b429;color:#17233b}
+/* La sesión es compacta y queda fuera de la cabecera sticky. */
+.estadoSesionAngel{display:flex;justify-content:flex-end;align-items:center;margin:.5rem auto;padding:0 1rem;max-width:1440px;min-height:0;font-size:.85rem;line-height:1.25}
+.estadoSesionAngel a{display:inline-flex;align-items:center;padding:.4rem .8rem;border:1px solid currentColor;border-radius:999px;text-decoration:none;background:var(--panelAngel,#fff);color:var(--enlaceAngel,#17416a);max-width:100%;overflow-wrap:anywhere}
+.estadoSesionAngel a:hover{text-decoration:underline}
+#mensajeCuentaAngel,#mensajeLoginAngel,#mensajeRegistroAngel,.avisoErrorAngel{padding:.75rem;margin:.75rem 0;border:2px solid currentColor;border-radius:.4rem;font-weight:600}
+[data-tipo=error]{color:#8b1e1e;background:#fff1f0}
+[data-tipo=exito]{color:#155a36;background:#e7f7ed}
+.avisoErrorAngel{background:#fff4d6;color:#503800}
+/* Contenido editorial, sin cambiar la hoja original del equipo. */
+#catalogoInicioAngel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:1.2rem}
+.noticiaAngel,.tarjetaTeoriaAngel{border:1px solid #7c879744;border-radius:1rem;padding:clamp(.9rem,2vw,1.5rem);margin-bottom:1rem;overflow:hidden}
+.noticiaAngel h4{margin:.6rem 0;font-size:1.4rem;line-height:1.2}
+.noticiaAngel p,.bloqueInfoAngel p,#sinopsisJuegoAngel,#detalleJuegoAngel,#enfoqueAngel{line-height:1.8;white-space:pre-line}
+.noticiaAngel .fechaNoticiaAngel{font-size:.8rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.figuraAngel{margin:0 0 .9rem;max-width:100%}
+.figuraAngel img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:.7rem;background:#17233b}
+.noticiaAngel .figuraAngel img{height:220px;object-fit:cover}
+.figuraAngel figcaption{font-size:.78rem;line-height:1.4;margin-top:.3rem;overflow-wrap:anywhere}
+#listaDesbloqueablesAngel .figuraAngel{max-width:410px}
+#imagenJuegoAngel .figuraAngel{max-width:780px;margin-inline:auto}
+#listaTeoriasAngel .tarjetaTeoriaAngel{max-width:100%}
+#listaTeoriasAngel .tarjetaTeoriaAngel h4{font-size:1.55rem}
+@media(max-width:600px){.carrusel-c4 .carousel-inner{padding-inline:40px}.carrusel-c4 .container-xxl{padding-inline:0!important}.carrusel-c4 .carrusel-c4__control{width:30px;height:30px}.estadoSesionAngel{justify-content:flex-end}.noticiaAngel .figuraAngel img{height:180px}}
+
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) :is(div,section)[id$="Angel"] > :is(div,article){background:var(--panelAngel);color:var(--textoAngel);border-color:var(--bordeAngel)}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) main :is(h2,h3),html:is(.modoOscuroAngel,.modoDaltonismoAngel) body>section:not([class]) h2{color:var(--textoAngel);-webkit-text-stroke:0;text-shadow:none}
+html:is(.modoOscuroAngel,.modoDaltonismoAngel) main a:not(.btn){color:var(--enlaceAngel)}
+main .figuraAngel img{width:100%;margin:0;border:0;aspect-ratio:auto;object-fit:contain}
+main .noticiaAngel .figuraAngel img{object-fit:cover}
+.estadoSesionAngel{width:min(100% - 2rem,72rem);padding:0}
+.cuenta__panel .carousel-indicators button{margin:0 3px;padding:0;box-shadow:none;border:0;border-radius:2px;height:5px;width:30px;background:#fff;transform:none}
+.cuenta__panel .carousel-indicators{z-index:4}
+.cuenta__panel-contenido{background:transparent;color:#fff}
+/* Los botones de salto deben quedar visibles bajo la cabecera fija. */
+@media(min-width:768px){html{scroll-padding-top:12rem}}
+.navbar-c4__menu .bi-list:empty::before{content:'☰';font-family:inherit!important;font-size:1.5rem}
+
+/* Panel de moderación independiente */
+.moderacionDirectaAngel{width:min(960px,calc(100% - 2rem));margin:2rem auto;padding:clamp(1rem,3vw,2rem);border:1px solid var(--bordeAngel,#b8c0cc);border-radius:16px}
+.moderacionDirectaAngel h2{margin-top:1.8rem}
+.moderacionDirectaAngel .tarjetaTeoriaAngel{margin:1rem 0;padding:1rem;border:1px solid var(--bordeAngel,#b8c0cc);border-radius:10px}
+.moderacionDirectaAngel button{margin:.3rem .4rem .3rem 0;padding:.55rem .9rem;border-radius:8px}
